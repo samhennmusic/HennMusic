@@ -1,0 +1,36 @@
+///
+/// HennMusic portfolio components
+///
+
+.portfolio-hero-art {
+	align-items: flex-start;
+	background:
+		radial-gradient(circle at 75% 28%, rgba(201, 133, 76, 0.35), transparent 32%),
+		linear-gradient(145deg, #51402a, #201f1a);
+	color: _palette(bg);
+	display: flex !important;
+	flex-direction: column;
+	justify-content: space-between;
+	min-height: 26em;
+	overflow: hidden;
+	padding: 2em;
+	position: relative;
+
+	#banner & > img {
+		height: 100%;
+		inset: 0;
+		object-fit: cover;
+		object-position: center 62%;
+		position: absolute;
+		width: 100%;
+	}
+
+	&:after {
+		background: linear-gradient(0deg, rgba(24, 21, 17, 0.25), transparent 40%);
+		content: '';
+		inset: 0;
+		pointer-events: none;
+		position: absolute;
+	}
+
+}

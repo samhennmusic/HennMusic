@@ -114,6 +114,12 @@ input[type="button"].primary, button.primary, .button.primary {
 	color: #241e16 !important;
 }
 
+.portfolio-hero-art {
+	background:
+		radial-gradient(circle at 75% 28%, rgba(201, 133, 76, 0.35), transparent 32%),
+		linear-gradient(145deg, #51402a, #201f1a);
+}
+
 #footer .copyright, #footer .copyright a {
 	color: _palette(fg-light);
 }

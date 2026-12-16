@@ -2271,6 +2271,17 @@ button,
     border-top: 0;
     margin-top: 0;
     padding-top: 0; }
+/* HennMusic portfolio components */
+.portfolio-hero-art {
+  align-items: flex-start;
+  background: radial-gradient(circle at 75% 28%, rgba(43, 184, 227, 0.4), transparent 32%), linear-gradient(145deg, #243b80, #111827);
+  color: #eef2f8;
+  display: flex !important;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 26em;
+  overflow: hidden;
+  padding: 2em; }
 /* Warm analog portfolio theme */
 :root {
   color-scheme: dark; }
@@ -2363,7 +2374,27 @@ input[type="submit"], input[type="reset"], input[type="button"], button, .button
 .posts article:before, .posts article:after {
   background: rgba(194, 173, 132, 0.32); }
 
+.portfolio-hero-art {
+  background:
+    radial-gradient(circle at 75% 28%, rgba(201, 133, 76, 0.35), transparent 32%),
+    linear-gradient(145deg, #51402a, #201f1a); }
 
 #footer .copyright, #footer .copyright a {
   color: #a79b80; }
+
+#banner .portfolio-hero-art > img {
+  height: 100%;
+  inset: 0;
+  object-fit: cover;
+  object-position: center 62%;
+  position: absolute;
+  width: 100%;
+  z-index: 0; }
+
+#banner .portfolio-hero-art:after {
+  background: linear-gradient(0deg, rgba(24, 21, 17, 0.25), transparent 40%);
+  content: '';
+  inset: 0;
+  pointer-events: none;
+  position: absolute; }
 
