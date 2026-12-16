@@ -1,0 +1,119 @@
+///
+/// Warm analog portfolio theme
+///
+
+:root {
+	color-scheme: dark;
+}
+
+body {
+	background:
+		radial-gradient(ellipse at 18% 0%, rgba(107, 77, 42, 0.18), transparent 40%),
+		linear-gradient(135deg, #24221c, #211f1a 65%, #28251d);
+}
+
+body, input, select, textarea {
+	color: _palette(fg);
+}
+
+a {
+	color: _palette(accent);
+
+	&:hover {
+		border-bottom-color: lighten(_palette(accent), 8);
+		color: lighten(_palette(accent), 8) !important;
+	}
+}
+
+strong, b, h1, h2, h3, h4, h5, h6, label {
+	color: _palette(fg-bold);
+}
+
+blockquote, code, hr, table tbody tr, table.alt tbody tr td,
+#sidebar > .inner > *, .mini-posts article, #menu > ul > li {
+	border-color: _palette(border);
+}
+
+code, table tbody tr:nth-child(2n + 1) {
+	background-color: rgba(213, 195, 153, 0.06);
+}
+
+header.major > :last-child, #header {
+	border-color: _palette(accent);
+}
+
+#main > .inner > section {
+	border-top-color: _palette(border);
+}
+
+#sidebar {
+	background-color: _palette(bg-alt);
+
+	> .inner > .alt {
+		background-color: #29271f;
+	}
+
+	.toggle:before {
+		color: _palette(accent);
+	}
+}
+
+#menu ul a, #menu ul span {
+	color: _palette(fg);
+}
+
+#menu ul a:hover, #menu ul span:hover,
+#menu ul a.opener:hover:before, #menu ul span.opener:hover:before {
+	color: lighten(_palette(accent), 8);
+}
+
+.features article {
+	background-color: rgba(255, 255, 255, 0.025);
+	border: solid 1px rgba(194, 173, 132, 0.2);
+	border-radius: _size(border-radius);
+	box-shadow: inset 0 1px rgba(255, 255, 255, 0.025), 0 0.6em 1.8em rgba(0, 0, 0, 0.12);
+}
+
+.features article .icon:before, #footer .icons a {
+	color: _palette(accent);
+}
+
+.features article .icon:after {
+	border-color: rgba(194, 173, 132, 0.42);
+}
+
+ul.contact li:before {
+	color: _palette(accent);
+}
+
+input[type="text"], input[type="password"], input[type="email"],
+input[type="tel"], input[type="url"], select, textarea {
+	border-color: rgba(194, 173, 132, 0.55);
+}
+
+
+input[type="text"], input[type="password"], input[type="email"],
+input[type="tel"], input[type="url"], select, textarea {
+	background-color: #e9dfca;
+	color: #30291f;
+}
+
+::placeholder {
+	color: #786b56 !important;
+	opacity: 1;
+}
+
+input[type="submit"], input[type="reset"], input[type="button"], button, .button {
+	box-shadow: inset 0 0 0 2px _palette(accent);
+	color: lighten(_palette(accent), 12) !important;
+}
+
+input[type="submit"].primary, input[type="reset"].primary,
+input[type="button"].primary, button.primary, .button.primary {
+	background-color: _palette(accent);
+	color: #241e16 !important;
+}
+
+#footer .copyright, #footer .copyright a {
+	color: _palette(fg-light);
+}

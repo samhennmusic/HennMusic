@@ -27,11 +27,11 @@
 	select,
 	textarea {
 		@include vendor('appearance', 'none');
-		background: _palette(bg);
+		background: #e9dfca;
 		border-radius: _size(border-radius);
 		border: none;
 		border: solid 1px _palette(border);
-		color: inherit;
+		color: #30291f;
 		display: block;
 		outline: 0;
 		padding: 0 1em;
@@ -59,7 +59,7 @@
 
 		option {
 			color: _palette(fg-bold);
-			background: _palette(bg);
+			background: #e9dfca;
 		}
 
 		&:focus {
