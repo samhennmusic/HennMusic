@@ -2271,6 +2271,89 @@ button,
     border-top: 0;
     margin-top: 0;
     padding-top: 0; }
+
+/* HennMusic contact page */
+.contact-page #main > .inner > section {
+  border-top: 0;
+  padding-top: 4em; }
+
+.contact-page .contact-intro {
+  margin-bottom: 3em;
+  max-width: 52em; }
+  .contact-page .contact-intro h1 {
+    margin-bottom: 0.35em; }
+  .contact-page .contact-intro > p:last-child {
+    max-width: 42em; }
+
+.contact-page .eyebrow {
+  color: #315cdb;
+  font-family: "Roboto Slab", serif;
+  font-size: 0.75em;
+  font-weight: 700;
+  letter-spacing: 0.075em;
+  margin-bottom: 1em;
+  text-transform: uppercase; }
+
+.contact-page .contact-grid {
+  display: grid;
+  gap: 2em;
+  grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr); }
+
+.contact-page .contact-panel {
+  background: #e2eaf4;
+  border-radius: 0.375em;
+  padding: 2.5em; }
+  .contact-page .contact-panel h2 {
+    font-size: 1.5em;
+    margin-bottom: 1.5em; }
+
+.contact-page .detail {
+  border-top: solid 1px rgba(172, 188, 211, 0.7);
+  margin-top: 1.5em;
+  padding-top: 1.25em; }
+  .contact-page .detail:first-of-type {
+    border-top: 0;
+    margin-top: 0;
+    padding-top: 0; }
+  .contact-page .detail p {
+    margin: 0; }
+
+.contact-page .detail-label {
+  color: #315cdb;
+  display: block;
+  font-size: 0.75em;
+  font-weight: 600;
+  letter-spacing: 0.075em;
+  margin-bottom: 0.5em;
+  text-transform: uppercase; }
+
+.contact-page .contact-form {
+  margin-bottom: 0; }
+  .contact-page .contact-form textarea {
+    min-height: 10em;
+    resize: vertical; }
+  .contact-page .contact-form button {
+    margin-top: 0.5em; }
+
+.contact-page #main .page-footer {
+  border-top: solid 1px rgba(172, 188, 211, 0.7);
+  padding-top: 2em; }
+  .contact-page #main .page-footer .copyright {
+    color: #8393a8;
+    font-size: 0.9em; }
+
+@media screen and (max-width: 980px) {
+  .contact-page .contact-grid {
+    grid-template-columns: 1fr; } }
+
+@media screen and (max-width: 736px) {
+  .contact-page #main > .inner > section {
+    padding-top: 3em; }
+  .contact-page .contact-intro {
+    margin-bottom: 2em; }
+  .contact-page .contact-panel {
+    padding: 1.5em; } }
+
 /* HennMusic portfolio components */
 .portfolio-hero-art {
   align-items: flex-start;
@@ -2344,6 +2427,22 @@ header.major > :last-child, #header {
 ul.contact li:before {
   color: #c9854c; }
 
+.contact-page .contact-panel {
+  background:
+    linear-gradient(145deg, rgba(112, 82, 47, 0.17), transparent 70%),
+    #302d23;
+  border: solid 1px rgba(194, 173, 132, 0.2); }
+
+.contact-page .detail, .contact-page #main .page-footer {
+  border-color: rgba(194, 173, 132, 0.32); }
+
+.contact-page .detail-label, .contact-page .eyebrow {
+  color: #dfa46f; }
+
+.contact-page .contact-form input:focus,
+.contact-page .contact-form textarea:focus {
+  border-color: #c9854c;
+  box-shadow: 0 0 0 1px #c9854c; }
 
 input[type="text"], input[type="password"], input[type="email"],
 input[type="tel"], input[type="url"], select, textarea {

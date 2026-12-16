@@ -1,0 +1,119 @@
+///
+/// HennMusic contact page
+///
+
+.contact-page {
+	#main > .inner > section {
+		border-top: 0;
+		padding-top: 4em;
+	}
+
+	.contact-intro {
+		margin-bottom: 3em;
+		max-width: 52em;
+
+		h1 {
+			margin-bottom: 0.35em;
+		}
+
+		> p:last-child {
+			max-width: 42em;
+		}
+	}
+
+	.eyebrow {
+		color: _palette(accent);
+		font-family: _font(family-heading);
+		font-size: 0.75em;
+		font-weight: _font(weight-heading);
+		letter-spacing: _font(kerning-heading);
+		margin-bottom: 1em;
+		text-transform: uppercase;
+	}
+
+	.contact-grid {
+		display: grid;
+		gap: 2em;
+		grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+	}
+
+	.contact-panel {
+		background: _palette(bg-alt);
+		border-radius: _size(border-radius);
+		padding: 2.5em;
+
+		h2 {
+			font-size: 1.5em;
+			margin-bottom: 1.5em;
+		}
+	}
+
+	.detail {
+		border-top: solid 1px _palette(border);
+		margin-top: 1.5em;
+		padding-top: 1.25em;
+
+		&:first-of-type {
+			border-top: 0;
+			margin-top: 0;
+			padding-top: 0;
+		}
+
+		p {
+			margin: 0;
+		}
+	}
+
+	.detail-label {
+		color: _palette(accent);
+		display: block;
+		font-size: 0.75em;
+		font-weight: _font(weight-bold);
+		letter-spacing: _font(kerning-heading);
+		margin-bottom: 0.5em;
+		text-transform: uppercase;
+	}
+
+	.contact-form {
+		margin-bottom: 0;
+
+		textarea {
+			min-height: 10em;
+			resize: vertical;
+		}
+
+		button {
+			margin-top: 0.5em;
+		}
+	}
+
+	#main .page-footer {
+		border-top: solid 1px _palette(border);
+		padding-top: 2em;
+
+		.copyright {
+			color: _palette(fg-light);
+			font-size: 0.9em;
+		}
+	}
+
+	@include breakpoint('<=medium') {
+		.contact-grid {
+			grid-template-columns: 1fr;
+		}
+	}
+
+	@include breakpoint('<=small') {
+		#main > .inner > section {
+			padding-top: 3em;
+		}
+
+		.contact-intro {
+			margin-bottom: 2em;
+		}
+
+		.contact-panel {
+			padding: 1.5em;
+		}
+	}
+}
