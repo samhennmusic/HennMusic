@@ -50,6 +50,38 @@
 	}
 }
 
+.clip-group + .clip-group {
+	margin-top: 3em;
+}
+
+.clip-grid {
+	display: grid;
+	gap: 1.5em;
+	grid-template-columns: repeat(3, minmax(0, 1fr));
+
+	&.technical-clips {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+}
+
+.clip-card {
+	min-width: 0;
+
+	video {
+		aspect-ratio: 16 / 9;
+		background: #171612;
+		border: solid 1px rgba(201, 133, 76, 0.35);
+		border-radius: _size(border-radius);
+		display: block;
+		object-fit: cover;
+		width: 100%;
+	}
+
+	h4 {
+		margin: 0.8em 0 0;
+	}
+}
+
 .audio-sample {
 	align-items: center;
 	background: #302d23;
