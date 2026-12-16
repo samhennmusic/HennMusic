@@ -140,6 +140,23 @@ input[type="button"].primary, button.primary, .button.primary {
 		linear-gradient(145deg, #51402a, #201f1a);
 }
 
+.demo-placeholder {
+	background:
+		radial-gradient(circle at 50% 45%, rgba(201, 133, 76, 0.28), transparent 52%),
+		linear-gradient(145deg, #292820, #4a3828);
+	border-color: rgba(201, 133, 76, 0.5);
+	color: #f1e7d2;
+}
+
+.demo-placeholder:before {
+	color: #d79a5e;
+	text-shadow: 0 0 1em rgba(201, 133, 76, 0.6);
+}
+
+.demo-placeholder p {
+	color: rgba(241, 231, 210, 0.78);
+}
+
 #footer .copyright, #footer .copyright a {
 	color: _palette(fg-light);
 }
